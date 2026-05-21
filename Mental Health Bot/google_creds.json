@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "astral-outpost-497018-m1",
+  "private_key_id": "932c3c0af05f8e7ac797a11271e14404a084f995",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDn27zTQ6xuPQNY\nW6WOFcG3Oact1yLXYlAFgOKKRf5lPC+zBx6r5ivRFu2ag5Rj/yFuLlA5xqNlpiit\nFi54TbjWy/azAuuVEzxBOJaZYG63l5liTVrG6IRFZJaJiifDdIVgIpWNNWgAcb8a\nP4FeDOQKT0QMgdWIATV2FImhB+A0AO9GpfYuNO8gz64KSUOXiQbHNig7XtBVoQSL\no69Zh6a5FIXtXhndxAA43O4k73pbAH34lHuNOhmahgjtQT6OJEetuBDIOIj1qiRV\nfpX0rsdpkAgvjAJvU6WycawG76wzydisCVcl3P82ahDd5cL6t5gNLuiPJQkHrXRB\nGJebUKsXAgMBAAECggEAcDHrqIuJx/psQPhwH1Y13BTg6hS9vl3LfS5F8UU3egNq\nzYX3eJUzxMUEiw164/yUT73Hgn21mb2S11bxe7OYaxBdu3gBSaz6LlFUxrlcOij4\nxxHJiJEBWJb5JWseHL2owMFbfu5F+lkQcYIjdsBkJP0AX9D/5AU5un7rrmmiO2cA\nUwy5xB0Sx4IgSa/CGPgo8DysT3+rNOnrbdyDWLzOBLoAFabKbDFIUpxYECAb2v5l\n7QTnDiLi06HVKkN/hxdrPu+gje6dw+vqfGDGRTTx6EFO0Hy1CWN9AFia1g/o+66H\nTymIDTHeUqHDfYyJ0OolT387CzGNQN1fimAVFHTauQKBgQD/o3zqSZ8AIOV/yj4D\ncN5r6EO5C7BwIsVTs42oc44OKnwKnZO4HWqCqYDcSf7v8EcJkmRu3ZdFzCJmIv7y\nnGNcdL0Cf0N4+s7zN0QAKvBdRhMoZrVCEU2hsdpd3qt5YIGAuOG8jJ0oWhrQAgO/\nzsG5Z+zrRhFZ6UT+h4Y+/ljNgwKBgQDoL6TWk3WYr1QqMwfm/ErVswc5cmhj9KjI\nkhUpWWzbCXk6FNjOfqq19nR3mJEkJ6gqDIuKoZ9yAUGSb0Lzw8gd37/ZTzQ1CTQU\n83u/lDrqD3E5ocnY9o4pXNqJ8bUEnTe012cwPzoD0d8Lx8Y3Vwj5qq+mCRkrcD2w\nY5h4LADr3QKBgCls2MUugPGIYyg+IaZ1F9XsoWzPFBxXxho2MnJlp1NsVwVxW4qu\nWaAqz5Li+sju6tQGQPgmOGk7Fyft69pstT06PZa2AL0OB5MqFX7hdmnm/RvC6QR3\nwVi+dWBYwPi+Rr4RN6NSNfVgBJBIg0sFuibNTHsjs5QaVO/aDksO9Fz5AoGAZTGW\noxqDjzci9H1nPUnKB9dOF8CANMhF45yfcnUSF2jKmADL+TuFhWbTneg1oc9S4Hi1\nPIdyaYqYnIy3Xmx+xF5nS/vUIiVPuK3hyj59atOuIlMcGN5kWSyp5qMcpNUsmTmk\nNIfp7g5DKuw3vJjHRaEZisC+Yos5p63Qntd201UCgYBKgghq6BlXE9GDlcNoDOtB\n/7GaOV+FabgbU5x3JPLrSZMYDUJaKOTS4xZV65ajwcIBLpVP0JlD24Smb5BQmHwY\nJYCBpiMMNrLVKcss3PvdkQOZ/0dwst7AFru+j/Ga8LmpXWoy1q3tKO2XRvFz636x\nMMJ3mRJFeNi/8ArDkLF4MA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "new-328@astral-outpost-497018-m1.iam.gserviceaccount.com",
+  "client_id": "114147284676677840832",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/new-328%40astral-outpost-497018-m1.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
